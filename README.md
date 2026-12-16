@@ -2,7 +2,7 @@
 
 ### I'm deeply passionate about infrastructure. 
 
-- 🔭 I'm currently working on **a self-hosted server** and some AI projects.
+- 🔭 I'm currently working on **Supabase** and some AI projects.
 
 - 🌱 I am studying **Linux** thoroughly, and focusing on **git**.
 
